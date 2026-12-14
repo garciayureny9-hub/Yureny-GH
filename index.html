@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nombre completo - Grupo">
+  <title>To Do List | Gracia Hernandez Yureny -- 5F</title>
+  <link rel="icon" href="assets/checklist.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">✓</span>
+      <div>
+        <h1>To Do App</h1>
+        <p class="student">YurenyGarcia</p>
+      </div>
+    </div>
+    <span class="project-tag">Proyecto 13</span>
+  </header>
+
+  <main class="app-shell">
+    <section class="intro">
+      <p class="eyebrow">Organiza tu día</p>
+      <h2>Mis tareas</h2>
+      <p class="subtitle">Agrega tus pendientes, márcalos cuando termines y elimina los que ya no necesites.</p>
+    </section>
+
+    <form id="taskForm" class="task-form" autocomplete="off">
+      <label class="sr-only" for="taskInput">Escribe una tarea</label>
+      <input id="taskInput" name="task" type="text" placeholder="Input task...." maxlength="140">
+      <button class="add-button" type="submit"><span aria-hidden="true">＋</span> Agregar tarea</button>
+      <p id="formMessage" class="form-message" role="alert" aria-live="polite"></p>
+    </form>
+
+    <section class="list-section" aria-labelledby="listTitle">
+      <div class="list-heading">
+        <h2 id="listTitle">Lista de tareas</h2>
+        <span id="taskCounter" class="counter">0 tareas</span>
+      </div>
+      <div id="taskList" class="task-list" aria-live="polite"></div>
+      <p id="emptyMessage" class="empty-message">No hay tareas pendientes. ¡Agrega la primera!</p>
+    </section>
+
+    <template id="taskTemplate">
+      <article class="task-card">
+        <div class="task-copy">
+          <p class="task-text"></p>
+          <small class="task-date"></small>
+        </div>
+        <div class="task-actions">
+          <button class="icon-button toggle-button" type="button" aria-label="Marcar tarea como completada" title="Completar / deshacer">
+            <span class="toggle-icon" aria-hidden="true">✓</span>
+          </button>
+          <button class="icon-button delete-button" type="button" aria-label="Eliminar tarea" title="Eliminar tarea">
+            <span aria-hidden="true">🗑</span>
+          </button>
+        </div>
+      </article>
+    </template>
+  </main>
+
+  <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Yureny Garcia Hernandez - Grupo 5F | CBTis No. 16</p>
+             <div class="social-links">
+                <a href="https://www.instagram.com/_yur_gh_" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/share/1GDjc7jo7h" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.tiktok.com/@yur_garcia09" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>
